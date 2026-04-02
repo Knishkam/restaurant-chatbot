@@ -1,25 +1,9 @@
 # restaurant-chatbot
-AI-powered restaurant chatbot for handling menu queries, order assistance, and customer interaction.
-## 📌 Overview
-AI-powered chatbot that helps users with menu selection and order queries.
-
-## 🚀 Features
-- Menu suggestion
-- Order handling
-- User interaction
-
+AI-powered restaurant chatbot built using Botpress/Voiceflow to handle menu queries and customer interactions.
 ## 🛠️ Tech Stack
-- Python / JavaScript
-- NLP (agar use kiya hai)
-
-## ▶️ How to Run
-1. Clone repo
-2. Install dependencies
-3. Run main file
-
-## 📷 Screenshots
-(Add images here)
-
-## 📈 Future Improvements
-- Add voice support
-- Connect with real APIs
+- Botpress / Voiceflow
+- Conversational AI
+- Flow-based logic
+- ## 📌 Note
+This chatbot is built using a no-code/low-code platform (Botpress/Voiceflow) focusing on conversation design and user experience.
+https://cdn.botpress.cloud/webchat/v3.6/shareable.html?configUrl=https://files.bpcontent.cloud/2026/03/18/09/20260318095224-NFWVUNYT.json
